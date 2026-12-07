@@ -1,0 +1,26 @@
+{
+  "name": "Clémentine Budon",
+  "role": "Game Designer",
+  "heroText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum eget varius lectus. Nunc feugiat mollis condimentum. Praesent.",
+  "aboutTitle": "Game Designer",
+  "aboutParagraphs": [
+    "Freshly graduated of the Game Design specialization at Objectif 3D (Montpellier, France), I put efforts into **teamwork and communication**, and like to focus my work on game feel and making my games as satisfying, ergonomic, and fun as possible.",
+    "I have been working on numerous student projects, varying from **video games**, board games, tabletop RPG, and virtual reality; and seek new experiences by participating in game jams and realizing side projects during my free time."
+  ],
+  "openToWork": true,
+  "openToWorkText": "I am currently open to work.",
+  "skills": [
+    "Signes & Feedbacks",
+    "UX design",
+    "Playtesting",
+    "Gamefeel analysis",
+    "Narrative design"
+  ],
+  "cvUrl": "https://drive.google.com/file/d/11M58K4q4sBfd_v8kPn1p8ODjir2UetRE/view?usp=sharing",
+  "cvPreview": "/content/profile/cvPreview.png",
+  "email": "clementine.budon@gmail.com",
+  "phone": "+33 6 41 16 89 43",
+  "location": "Montpellier, France",
+  "linkedinUrl": "https://fr.linkedin.com/in/cl%C3%A9mentine-budon",
+  "linkedinLabel": "Clémentine Budon"
+}

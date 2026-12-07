@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "title": "Civilization VI",
+      "category": "Last Liked Video Game",
+      "description": "While I can't seems to finish a single game, I still find myself fascinated at the gameplay's deepness and the UX",
+      "image": "/content/obsessions/items/0/image.jpg"
+    },
+    {
+      "title": "The Secret Life of Walter Mitty",
+      "category": "Last Liked Movie",
+      "description": "This movie just felt good to watch, and delivered a very wholesome message, with lots and lots of things I love.",
+      "image": "/content/obsessions/items/1/image.png"
+    },
+    {
+      "title": "胎児の夢",
+      "category": "Last Liked Music Album",
+      "description": "This whole album feels so relaxing and the melodies are so beautiful it makes me want to crawl under a bed.",
+      "image": "/content/obsessions/items/2/image.png"
+    }
+  ]
+}

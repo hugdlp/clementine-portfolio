@@ -1,0 +1,199 @@
+{
+  "items": [
+    {
+      "slug": "project-oasys",
+      "published": true,
+      "title": "OaSYS",
+      "cardDescription": "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "cardImage": "/content/projects/items/0/cardImage.png",
+      "subtitle": "Runner – First Person – Competitive – Fast-paced",
+      "heroMedia": "/content/projects/items/0/heroMedia.png",
+      "videoUrl": "",
+      "role": "",
+      "teamSize": "20+",
+      "duration": "1 year",
+      "platform": "",
+      "status": "",
+      "tools": [
+        "Unreal Engine",
+        "Figma",
+        "Google Sheets"
+      ],
+      "playLinks": [],
+      "contributions": [],
+      "description": "Projet le plus important réalisé pendant 1 an avec 4 mois de pré-production. Système intelligent d’analyse et de simulation. Disponible sur Steam.",
+      "challenge": "",
+      "outcome": "",
+      "learnings": "",
+      "sections": [
+        {
+          "title": "3C - Rational Weapon Design",
+          "kind": "",
+          "text": "C’est grosso-modo un tableur dynamique qui m’a permis, pendant la préproduction, de me donner une idée de l’équilibrage de chacune des armes sur plusieurs paramètres divers. Une problématique avec les tableurs et les autres documents comme ça, (qui constituent une grosse partie de mon travail), c’est qu'à moins de voir l’image en taille 100%; est ce que tu penses que c’est possible de pouvoir zoomer sur l’image en cliquant dessus ?",
+          "videoUrl": "",
+          "images": [
+            "/content/projects/items/0/sections/0/images/0.png"
+          ],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "S&F - Signs & Feedback",
+          "kind": "",
+          "text": "Une liste organisée en tableur de tous les retours visuels, audios, et haptiques possibles pour chacune des actions du joueurs.",
+          "videoUrl": "",
+          "images": [
+            "/content/projects/items/0/sections/1/images/0.png"
+          ],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "UX Flowchart",
+          "kind": "",
+          "text": "Un graphique pour la navigation dans les menus du jeu, avec plusieurs références, idées, des besoins graphiques listés, etc…",
+          "videoUrl": "",
+          "images": [
+            "/content/projects/items/0/sections/2/images/0.jpg"
+          ],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Figma Prototype",
+          "kind": "",
+          "text": "Pour celui ci je pense que le plus pratique ce serait directement d’envoyer le lien Figma, parce que bon sinon c’est une image pour chacun des écrans et c’est quand même moins pratique je pense.",
+          "videoUrl": "",
+          "images": [],
+          "links": [
+            "https://www.figma.com/design/dgmGBoMb8I3wu4ixSw05jl/OASYS?node-id=47-146&t=bq3l9gHogtgg6M9s-1"
+          ],
+          "files": []
+        }
+      ]
+    },
+    {
+      "slug": "project-chignik",
+      "published": true,
+      "title": "Chignik",
+      "cardDescription": "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "cardImage": "/content/projects/items/1/cardImage.png",
+      "subtitle": "Runner – First Person – Competitive – Fast-paced",
+      "heroMedia": "/content/projects/items/1/heroMedia.png",
+      "videoUrl": "",
+      "role": "",
+      "teamSize": "20+",
+      "duration": "1 year",
+      "platform": "",
+      "status": "",
+      "tools": [
+        "Unreal Engine",
+        "Figma",
+        "Google Sheets"
+      ],
+      "playLinks": [],
+      "contributions": [],
+      "description": "Projet de jeu de rôle non terminé mais avec un bon travail de mise en page et de map making.",
+      "challenge": "",
+      "outcome": "",
+      "learnings": "",
+      "sections": [
+        {
+          "title": "Mise en page",
+          "kind": "",
+          "text": "C’est à ça qu’a finis par ressembler le projet à la fin du temps impartie.",
+          "videoUrl": "",
+          "images": [],
+          "links": [],
+          "files": [
+            "/content/projects/items/1/sections/0/files/0.pdf"
+          ]
+        },
+        {
+          "title": "Map Making",
+          "kind": "",
+          "text": "Un plan que j’ai fait sur Photoshop de la ville principale dans laquelle les joueurs passent à un moment.",
+          "videoUrl": "",
+          "images": [
+            "/content/projects/items/1/sections/1/images/0.jpg"
+          ],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Création de matériel",
+          "kind": "",
+          "text": "\tÀ un moment je me suis dis que, pour un maître du jeu, ça devait être compliqué de s’organiser pour avoir toutes les informations disponibles le plus rapidement possible derrière son petit paravent. Du coup je me suis dis que ce serait sympa d’avoir des petits trucs à déplier avec plusieurs infos concises dessus.",
+          "videoUrl": "",
+          "images": [
+            "/content/projects/items/1/sections/2/images/0.jpg"
+          ],
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "slug": "project-golf-in-wonderland",
+      "published": true,
+      "title": "Golf in Wonderland",
+      "cardDescription": "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "cardImage": "/content/projects/items/2/cardImage.png",
+      "subtitle": "Runner – First Person – Competitive – Fast-paced",
+      "heroMedia": "/content/projects/items/2/heroMedia.png",
+      "videoUrl": "",
+      "role": "",
+      "teamSize": "20+",
+      "duration": "1 year",
+      "platform": "",
+      "status": "",
+      "tools": [
+        "Unreal Engine",
+        "Figma",
+        "Google Sheets"
+      ],
+      "playLinks": [],
+      "contributions": [],
+      "description": "Jeu de golf multijoueur inspiré d’Alice au pays des merveilles.",
+      "challenge": "",
+      "outcome": "",
+      "learnings": "",
+      "sections": [
+        {
+          "title": "GPE Design",
+          "kind": "",
+          "text": "C’est un tableur pour se donner une idée théorique de la difficultée générée par un pattern spécifique de GPE (ici une rivière de thé) pendant l’élaboration du level design. Globalement ça devient plutôt obsolète après les premiers play tests, mais c’est toujours utile à avoir pour éviter de faire une expérience totalement incohérente.",
+          "videoUrl": "",
+          "images": [
+            "/content/projects/items/2/sections/0/images/0.png",
+            "/content/projects/items/2/sections/0/images/1.png"
+          ],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "UX Flowchart",
+          "kind": "",
+          "text": "Comme pour OaSYS, un UX Flowchart, avec globalement drôlement moins d’infos (pour ma défense c’était deux ans avant).",
+          "videoUrl": "",
+          "images": [
+            "/content/projects/items/2/sections/1/images/0.jpg"
+          ],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Level Design Document",
+          "kind": "",
+          "text": "C’est peut être le seul truc dont je suis encore fière sur le projet, mais c’est techniquement un travail de Level Designer, pas de Game Designer, donc je dois me retenir de l’afficher + haut malheureusement :(... En gros pour les niveaux dans ce jeu on avait tout fait en module, pour que ce soit plus simple pour les graphistes qui passeront après. Du coup j’avais préparé un gros gros document photoshop avec tous nos modules, et après pour les Level Design Document il suffisait d’y repasser et de composer le truc comme des LEGO.",
+          "videoUrl": "",
+          "images": [
+            "/content/projects/items/2/sections/2/images/0.jpg"
+          ],
+          "links": [],
+          "files": []
+        }
+      ]
+    }
+  ]
+}

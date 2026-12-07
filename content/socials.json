@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "label": "LinkedIn",
+      "url": "https://fr.linkedin.com/in/cl%C3%A9mentine-budon",
+      "icon": "/content/socials/items/0/icon.png"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:clementine.budon@gmail.com",
+      "icon": "/content/socials/items/1/icon.png"
+    },
+    {
+      "label": "Steam",
+      "url": "https://steamcommunity.com/id/clementinette/",
+      "icon": "/content/socials/items/2/icon.png"
+    },
+    {
+      "label": "Backloggd",
+      "url": "https://bckl.gg/bnFe",
+      "icon": "/content/socials/items/3/icon.png"
+    },
+    {
+      "label": "Letterboxd",
+      "url": "https://boxd.it/412iF",
+      "icon": "/content/socials/items/4/icon.png"
+    }
+  ]
+}
