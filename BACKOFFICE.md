@@ -1,7 +1,7 @@
 # Back-office du portfolio
 
 Le contenu du site (textes, projets, images, réseaux…) se modifie depuis une
-interface d'administration, **sans toucher au code** : <https://VOTRE-SITE/keystatic>
+interface d'administration, **sans toucher au code** : <https://clementine-portfolio-rouge.vercel.app/keystatic>
 
 Outil utilisé : [Keystatic](https://keystatic.com) (gratuit, open source).
 Le contenu est stocké dans le dépôt GitHub du site :
@@ -26,9 +26,12 @@ modifient dans **Réglages → Textes des sections & référencement**.
 
 ## Pour Clémentine : modifier le site
 
-1. Aller sur `https://VOTRE-SITE/keystatic` et se connecter avec GitHub.
+1. Aller sur `https://clementine-portfolio-rouge.vercel.app/keystatic` et se connecter avec GitHub.
 2. Choisir une rubrique à gauche, modifier, puis cliquer sur **Save**.
 3. Le site en ligne se met à jour tout seul en **1 à 2 minutes**.
+
+La première ouverture de l'admin peut prendre une dizaine de secondes (il
+charge le contenu depuis GitHub) : c'est normal, laisser la roue tourner.
 
 ### Mise en forme des textes
 
@@ -108,8 +111,10 @@ npm install
 npm run dev
 ```
 
-Ouvrir <http://localhost:3000/keystatic>. En local, l'admin écrit directement
-dans les fichiers du projet (pas besoin de GitHub).
+Ouvrir <http://localhost:3000/keystatic>. Sans `NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO`
+dans `.env`, l'admin écrit directement dans les fichiers du projet. Avec cette
+variable, il passe en mode GitHub et redirige vers `127.0.0.1` (autorisé dans
+`next.config.ts`).
 
 ### 2. Mettre le site sur GitHub + Vercel
 
@@ -129,7 +134,7 @@ dans les fichiers du projet (pas besoin de GitHub).
 3. Installer l'application GitHub sur le dépôt (l'assistant le propose).
 4. Dans les réglages de la GitHub App (github.com → Settings → Developer
    settings → GitHub Apps), ajouter l'URL de callback de production :
-   `https://VOTRE-SITE/api/keystatic/github/oauth/callback`
+   `https://clementine-portfolio-rouge.vercel.app/api/keystatic/github/oauth/callback`
 5. Copier ces 5 variables (`NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO` + les 4)
    dans Vercel → Settings → Environment Variables, puis redéployer.
 6. Ajouter Clémentine comme **collaboratrice** du dépôt GitHub
