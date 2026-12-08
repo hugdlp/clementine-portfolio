@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Site toujours sombre, quel que soit le thème du téléphone / de l'ordi */
+  --background: #262626;
+  --foreground: #ededed;
 
   --primary: #f0d784;
   --secondary: #ad8915;
@@ -43,13 +44,7 @@
 
 html {
   scroll-behavior: smooth;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #262626;
-    --foreground: #ededed;
-  }
+  color-scheme: dark;
 }
 
 .text-outline-gold {

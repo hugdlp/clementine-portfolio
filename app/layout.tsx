@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Jura } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "react-hot-toast";
@@ -17,6 +17,13 @@ const jura = Jura({
   display: "swap",
   preload: false,
 });
+
+// Le site est conçu en sombre : on l'indique au navigateur pour qu'un téléphone
+// en mode clair (ou en « mode sombre forcé ») n'inverse pas les couleurs.
+export const viewport: Viewport = {
+  themeColor: "#262626",
+  colorScheme: "dark",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
