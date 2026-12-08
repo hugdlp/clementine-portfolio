@@ -45,7 +45,7 @@ const buildCsp = ({ admin }: { admin: boolean }) =>
     "frame-src 'self' https://www.youtube-nocookie.com https://player.vimeo.com",
     `font-src 'self' data:${admin ? " https://fonts.gstatic.com" : ""}`,
     `connect-src 'self' https://formspree.io${admin ? " https://api.github.com" : ""}${isDev ? " ws:" : ""}`,
-    "form-action 'self' https://formspree.io",
+    `form-action 'self' https://formspree.io${admin ? " https://github.com" : ""}`,
     "frame-ancestors 'self'", // aperçu PDF intégré sur les pages projets
     "base-uri 'self'",
     "object-src 'none'",
@@ -68,6 +68,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // En mode GitHub, Keystatic redirige localhost vers 127.0.0.1 (dev uniquement)
+  allowedDevOrigins: ["127.0.0.1"],
   env: {
     NEXT_PUBLIC_CONTENT_VERSION: isDev ? "dev" : contentVersion(),
   },
