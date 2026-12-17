@@ -44,7 +44,7 @@ const buildCsp = ({ admin }: { admin: boolean }) =>
     // Vidéos intégrées (YouTube sans cookies, Vimeo) + aperçu PDF du site
     "frame-src 'self' https://www.youtube-nocookie.com https://player.vimeo.com",
     `font-src 'self' data:${admin ? " https://fonts.gstatic.com" : ""}`,
-    `connect-src 'self' https://formspree.io${admin ? " https://api.github.com" : ""}${isDev ? " ws:" : ""}`,
+    `connect-src 'self' https://formspree.io${admin ? " https://api.github.com https://raw.githubusercontent.com" : ""}${isDev ? " ws:" : ""}`,
     `form-action 'self' https://formspree.io${admin ? " https://github.com" : ""}`,
     "frame-ancestors 'self'", // aperçu PDF intégré sur les pages projets
     "base-uri 'self'",
